@@ -80,10 +80,10 @@ Open your browser at `http://localhost:8501`.
 
 | Parameter | Default Value | Description |
 |-----------|---------------|-------------|
-| `BASE_URL` | `https://cheaperzone.in/` | Website root for category discovery |
-| `API_URL` | `https://gql.cheaperzoneretail.in/v1/graphql` | GraphQL API endpoint |
-| `DEFAULT_IMAGE_BASE_URL` | `https://api.cheaperzoneretail.in/` | Media CDN prefix for product images |
-| `DEFAULT_WAREHOUSE_ID` | `fd3abea8-d801-4841-bc1e-6c507a61938d` | Primary fulfillment warehouse (Surat) |
+| `BASE_URL` | `https://ce.in/` | Website root for category discovery |
+| `API_URL` | `https://gql.c************l.in/v1/graphql` | GraphQL API endpoint |
+| `DEFAULT_IMAGE_BASE_URL` | `https://api.c***********l,in/` | Media CDN prefix for product images |
+| `DEFAULT_WAREHOUSE_ID` | `fd*******38d` | Primary fulfillment warehouse (Surat) |
 | `DEFAULT_CUSTOMER_ID` | `00000000-0000-0000-0000-000000000000` | Anonymous guest customer identifier |
 
 ---
